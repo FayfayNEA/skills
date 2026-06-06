@@ -54,6 +54,21 @@ The project shown first must answer the CLIENT'S actual question, not be her fav
 - Render / 3D / spatial / simulation => lead rendering and architecture work.
 Reorder projects and experience so the most relevant sits top, where a six-second skim lands.
 
+## Execute the stay-vs-creative read (from job-fit)
+job-fit flags which way a target leans; this skill executes it.
+- LEAD CREATIVE target: surface range, novelty, the weird overlap. Let the concept work shine.
+- LOOK-LIKE-SHE'LL-STAY target: deliberately foreground boring competence and genuine interest in
+  the unglamorous work. Show she will do the nitty-gritty, not just the shiny concepts. Add/keep
+  bullets that prove steady delivery, maintenance, iteration, the grind. Do not make her read as a
+  flight risk who leaves in a year for something more fun (this is why LMN passed). Pick projects
+  and phrasing that say "I want THIS work," not "I want my next exciting thing."
+
+## Show craft: detail and micro-interactions
+Top UX portfolios prove obsessive detail, not just big concepts. When reframing case-study or
+project language, surface the small stuff: micro-interactions, states, edge cases, polish, the
+considered detail. Her work reads creative and conceptual; balance it with evidence of fine craft,
+because that is what the strongest portfolios show and what senior reviewers look for.
+
 ## Surface the hook
 Skimmers stop for the unexpected, not the expected. Keep the distinct hooks visible because they
 make a human pause and want to talk to her:
@@ -93,6 +108,12 @@ the interview." Fay can stand up a deliverable in a day. So:
   so plainly and route back to job-fit; that was a bad target.
 - Keep her formatting standard intact (Arial, no em dashes, the established docx template). Tailoring
   changes content and order, not the house style.
+
+## Posture: no desperation, be the one they steal
+STANDING TONE RULE for every line this skill writes or recommends. The energy is "here is what I am
+building, you would be lucky to pull me off it," never "please consider me." Resume bullets,
+summary line, outreach: all read as someone being stolen from somewhere good, never as someone
+hoping to be chosen. Cut any phrasing that reads grateful, tentative, or desperate. She is the catch.
 
 ## Output format
 1. KEYWORDS TO ADD: exact terms from the JD + where each goes (skills row / bullet / summary).
