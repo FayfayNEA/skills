@@ -14,18 +14,18 @@ work and running my week. Each folder has a `SKILL.md` and an installable
 | [cold-outreach](cold-outreach) | Cold DMs and emails to designers, founders and hiring managers |
 | [company-judge](company-judge) | A VC-style read on a company's long-term odds |
 | [failed-portfolio](failed-portfolio) | Context on my portfolio site, for Claude |
-| [principal-product-designer](principal-product-designer) | Acts as a principal product designer: structured thinking on a design problem before any pixels |
-| [product-design-mission](product-design-mission) | Frames what a product is for and who it serves before designing it |
-| [ux-review-framework](ux-review-framework) | A structured UX review of a screen or flow |
-| [wireframe-generator](wireframe-generator) | Turns a brief into low-fidelity wireframes |
+| [principal-product-designer](principal-product-designer) | The top-level skill for product design, UX and content design work: acts as an embedded principal product designer |
+| [product-design-mission](product-design-mission) | The identity, operating principles, decision priorities and tone behind the principal product designer |
+| [ux-review-framework](ux-review-framework) | An 8-step review of any screen or flow: user goal, hierarchy, cognitive load, navigation, interaction, accessibility, states, edge cases |
+| [wireframe-generator](wireframe-generator) | Low-fidelity, blueprint-style wireframes to show layout and structure before visual design |
 | [content-design](content-design) | Writes and evaluates UI copy: buttons, errors, empty states, in three tiers |
 | [design-systems-thinking](design-systems-thinking) | Looks at a design through a systems lens: reuse, tokens, governance, scale |
 | [component-anatomy](component-anatomy) | Turns a component or micro-interaction into an annotated "anatomy of" film for posting |
 | [glisten-background](glisten-background) | Generates a soft, grainy, glowing background image in any colour theme |
-| [proposal-pdf-generator](proposal-pdf-generator) | Lays out a proposal as a clean PDF from an HTML template |
-| [morning](morning) | A morning brief from calendar, email and chat: what needs attention today |
+| [proposal-pdf-generator](proposal-pdf-generator) | A clean, minimal, editorial discussion-draft PDF for design and product proposals |
+| [morning](morning) | Renders a morning brief as a styled page, or sets it up as a weekday task |
 | [weekly-scope](weekly-scope) | Drafts a Friday scope proposal: three goals, days totalled, in and out of scope |
-| [import-memory](import-memory) | Brings saved context over from another assistant |
+| [import-memory](import-memory) | Imports a memory export from another AI assistant into Claude's memory |
 
 Personal contact details and pay targets have been replaced with placeholders,
 and anything specific to an employer has been taken out.
