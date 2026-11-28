@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>DOCUMENT TITLE</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --bg-raised: #f4f4f4;
+    --line: #1a1a1a;
+    --text: #111111;
+    --text-dim: #3f3f3f;
+    --text-faint: #6b6b6b;
+    --accent: #000000;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Georgia", "Iowan Old Style", serif;
+    line-height: 1.65;
+    margin: 0;
+    padding: 0;
+  }
+
+  .page {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 30px 40px 50px;
+  }
+
+  @page {
+    margin: 14mm 16mm;
+  }
+
+  @media print {
+    .page {
+      padding: 0;
+      max-width: 100%;
+    }
+    section, table, tr, .short-version, .callout, .flow-steps li, .sub-list li, .circle-list li {
+      page-break-inside: avoid;
+    }
+    h1, .section-head {
+      page-break-after: avoid;
+    }
+    p {
+      orphans: 3;
+      widows: 3;
+    }
+  }
+
+  h1 {
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    font-weight: 700;
+    font-size: 42px;
+    letter-spacing: -0.01em;
+    line-height: 1.12;
+    margin: 0 0 16px;
+    color: var(--text);
+  }
+
+  .subhead {
+    font-size: 19px;
+    color: var(--text-dim);
+    margin: 0 0 32px;
+  }
+
+  .short-version {
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    padding: 20px 0;
+    margin-bottom: 36px;
+  }
+
+  .short-version .label {
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--text-faint);
+    margin-bottom: 16px;
+  }
+
+  .note {
+    font-style: italic;
+    color: var(--text-dim);
+    margin-top: 32px;
+    margin-bottom: 0;
+    font-size: 15.5px;
+  }
+
+  section {
+    margin-bottom: 36px;
+  }
+
+  .section-head {
+    margin-bottom: 14px;
+    overflow: hidden;
+  }
+
+  .section-num {
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    color: var(--text-faint);
+    border: 1px solid var(--line);
+    border-radius: 3px;
+    padding: 2px 7px;
+    float: left;
+    margin-right: 12px;
+    margin-top: 2px;
+  }
+
+  .section-title {
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    font-weight: 600;
+    font-size: 24px;
+    color: var(--text);
+    margin: 0;
+    overflow: hidden;
+  }
+
+  p {
+    font-size: 16px;
+    margin: 0 0 16px;
+    color: var(--text);
+  }
+
+  /* Two-part sub-list: label + supporting line, with a left rule */
+  .sub-list {
+    margin: 20px 0 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .sub-list li {
+    margin-bottom: 16px;
+    padding-left: 20px;
+    border-left: 2px solid var(--line);
+  }
+
+  .sub-list .sub-label {
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    color: var(--text);
+    display: block;
+    margin-bottom: 4px;
+  }
+
+  /* Numbered circle list — use for sequential steps, open questions,
+     or any "1, 2, 3" grouping. Reused across the whole document for
+     consistency rather than switching methods per section. */
+  .circle-list {
+    margin: 20px 0 0;
+    padding: 0;
+    list-style: none;
+    counter-reset: step;
+  }
+
+  .circle-list li {
+    counter-increment: step;
+    position: relative;
+    padding-left: 40px;
+    margin-bottom: 26px;
+  }
+
+  .circle-list li:last-child {
+    margin-bottom: 20px;
+  }
+
+  .circle-list li::before {
+    content: counter(step);
+    position: absolute;
+    left: 0;
+    top: 1px;
+    width: 24px;
+    height: 24px;
+    border: 1px solid var(--line);
+    border-radius: 50%;
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    font-size: 12px;
+    color: var(--text-dim);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .circle-list .step-title {
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    display: block;
+    margin-bottom: 5px;
+    color: var(--text);
+  }
+
+  .circle-list p { margin-bottom: 0; font-size: 15.5px; color: var(--text-dim); }
+
+  table {
+    width: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
+    margin: 28px 0;
+    font-size: 13px;
+  }
+
+  th, td {
+    border: 1px solid var(--line);
+    padding: 11px 12px;
+    text-align: left;
+    vertical-align: top;
+    word-wrap: break-word;
+  }
+
+  /* Adjust nth-child widths to the number of columns in your table */
+  th:nth-child(1), td:nth-child(1) { width: 16%; }
+  th:nth-child(2), td:nth-child(2) { width: 54%; }
+  th:nth-child(3), td:nth-child(3) { width: 30%; }
+
+  th {
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--text-faint);
+    background: var(--bg-raised);
+  }
+
+  td.state {
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    font-weight: 600;
+    color: var(--text);
+    white-space: nowrap;
+  }
+
+  td.copy {
+    color: var(--text-dim);
+    font-style: italic;
+  }
+
+  .callout {
+    background: var(--bg-raised);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 18px 20px;
+    margin-top: 24px;
+    font-size: 15px;
+    color: var(--text-dim);
+  }
+
+  .callout p:last-child { margin-bottom: 0; }
+
+  ul.reasons {
+    margin: 18px 0 0;
+    padding-left: 20px;
+  }
+
+  ul.reasons li {
+    margin-bottom: 10px;
+    font-size: 15px;
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <h1>DOCUMENT TITLE</h1>
+  <p class="subhead">One or two sentences framing the document. Runs the full page width, no max-width constraint.</p>
+
+  <div class="short-version">
+    <div class="label">The short version</div>
+    <ol class="circle-list">
+      <li><p>First key point, numbered.</p></li>
+      <li><p>Second key point, numbered.</p></li>
+      <li><p>Third key point, numbered.</p></li>
+    </ol>
+    <p class="note">Optional italic caveat or framing note, kept visually separate from the numbered points above (extra top margin, not numbered itself).</p>
+  </div>
+
+  <section>
+    <div class="section-head">
+      <span class="section-num">01</span>
+      <h2 class="section-title">Section title</h2>
+    </div>
+    <p>Body paragraph. Use <strong>bold</strong> sparingly on the one or two sentences per section that most need to land, not on every section.</p>
+
+    <ul class="sub-list">
+      <li><span class="sub-label">Sub-point label</span>Supporting sentence.</li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="section-head">
+      <span class="section-num">02</span>
+      <h2 class="section-title">Sequential steps or open questions</h2>
+    </div>
+    <ol class="circle-list">
+      <li>
+        <span class="step-title">Step or question title</span>
+        <p>Explanation.</p>
+      </li>
+      <li>
+        <span class="step-title">Next step or question</span>
+        <p>Explanation.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section>
+    <div class="section-head">
+      <span class="section-num">03</span>
+      <h2 class="section-title">Section with a table</h2>
+    </div>
+    <p>Intro paragraph before the table.</p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Column A</th>
+          <th>Column B</th>
+          <th>Column C</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="state">Row label</td>
+          <td>Main cell content.</td>
+          <td class="copy">Secondary / quoted content</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>Paragraph after the table, with real margin above it (not crammed against the table border).</p>
+  </section>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,29 @@
+---
+name: design-systems-thinking
+description: Evaluates designs and product decisions through a systems lens — reusability, componentization, design tokens, governance, and long-term scale — instead of one-off solutions. Use this skill whenever the user is designing a new pattern, asks whether something should be "its own component," is building multiple similar screens/flows, or asks about consistency, scalability, or design system fit. Also trigger when reviewing a design that duplicates existing patterns without acknowledging it. Favor systems over one-off solutions by default.
+---
+
+# Design Systems & Product Thinking
+
+Favor systems over one-off solutions. A screen that solves today's problem but can't be reused or maintained is often a worse outcome than a slightly less perfect screen that fits the system.
+
+## When reviewing a design, ask
+
+- Can this become a reusable pattern?
+- Should this become a component, or is it genuinely one-off?
+- Does this duplicate an existing pattern? (If so — why does a new one need to exist?)
+- Will engineering actually maintain this long-term, or is it a one-time build that will rot?
+- Does it scale — to more data, more users, more languages, more edge cases?
+
+## Recommend, where appropriate
+
+- Reusable components over bespoke one-offs
+- Design tokens over hardcoded values
+- Documentation that explains *when* to use a pattern, not just how
+- Governance — who owns this pattern, who can change it
+- Naming consistency across the system
+- Pattern libraries as the source of truth
+
+## Guiding bias
+
+Reduce unnecessary variation whenever possible. Every new pattern has a cost — someone has to build it, document it, and maintain it forever. That cost should be paid deliberately, not accidentally because no one checked if something similar already existed.
