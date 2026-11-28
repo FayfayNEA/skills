@@ -40,6 +40,19 @@ phrasing: if the JD says "design systems," the resume says "design systems," not
 libraries." Only mirror what is TRUE. Never insert a skill she does not have. If she has the
 thing under a different name, rename it to theirs. List which exact terms to add and where
 (skills row, a bullet, the summary line).
+
+### Verbatim keyword pass (mandatory, before output)
+Extract every noun phrase that appears 2+ times in the JD. Check each one appears
+word-for-word somewhere in the resume — no synonyms, no paraphrase. This is the single
+highest-leverage ATS move; do it explicitly, every time, not as a byproduct of bullet
+reframing. Any term that fails the check goes in KEYWORDS TO ADD with the exact JD wording.
+
+### Keyword placement
+Critical mirrored terms must land in the top third of the document — summary line, skills
+row, first project — where ATS parsers and human skimmers weight heaviest. A term that only
+appears in a project three-quarters down does not count as covered. If a must-have term
+currently only lives in a lower bullet, move or duplicate it up.
+
 ### 2. Bullets reframed (their language, her work)
 Rewrite existing bullets so the same real accomplishment is stated in the JD's vocabulary and
 priorities. Same facts, re-aimed. If the JD prioritizes research, the bullet leads with the
@@ -54,20 +67,9 @@ The project shown first must answer the CLIENT'S actual question, not be her fav
 - Render / 3D / spatial / simulation => lead rendering and architecture work.
 Reorder projects and experience so the most relevant sits top, where a six-second skim lands.
 
-## Execute the stay-vs-creative read (from job-fit)
-job-fit flags which way a target leans; this skill executes it.
-- LEAD CREATIVE target: surface range, novelty, the weird overlap. Let the concept work shine.
-- LOOK-LIKE-SHE'LL-STAY target: deliberately foreground boring competence and genuine interest in
-  the unglamorous work. Show she will do the nitty-gritty, not just the shiny concepts. Add/keep
-  bullets that prove steady delivery, maintenance, iteration, the grind. Do not make her read as a
-  flight risk who leaves in a year for something more fun (this is why LMN passed). Pick projects
-  and phrasing that say "I want THIS work," not "I want my next exciting thing."
-
-## Show craft: detail and micro-interactions
-Top UX portfolios prove obsessive detail, not just big concepts. When reframing case-study or
-project language, surface the small stuff: micro-interactions, states, edge cases, polish, the
-considered detail. Her work reads creative and conceptual; balance it with evidence of fine craft,
-because that is what the strongest portfolios show and what senior reviewers look for.
+### Title ordering
+Lead titles with the scannable, JD-matching term first: "Product Designer & Founder," not
+"Founder & Chief Product Designer." Same facts, ATS-readable order.
 
 ## Surface the hook
 Skimmers stop for the unexpected, not the expected. Keep the distinct hooks visible because they
@@ -91,6 +93,12 @@ specific overlap that matters to THIS company in one breath, in their language. 
 "product designer and builder." For a render-heavy role it names rendering. For a hardware role it
 names shipped physical-digital products. One line, pointed at them.
 
+## Title mirroring (new rule)
+The summary's first words must be the exact role title from the JD, verbatim — "Product
+Designer," not "Product designer and engineer," not a rephrase. ATS title-match scoring
+weighs the opening of the summary heaviest. State the mirrored title first, then pivot into
+her specific overlap in the same line.
+
 ## Honesty rules: the pre-build line
 The line is NOT "only claim what is already done." It is "claim anything she can make TRUE before
 the interview." Fay can stand up a deliverable in a day. So:
@@ -109,13 +117,15 @@ the interview." Fay can stand up a deliverable in a day. So:
 - Keep her formatting standard intact (Arial, no em dashes, the established docx template). Tailoring
   changes content and order, not the house style.
 
-## Posture: no desperation, be the one they steal
-STANDING TONE RULE for every line this skill writes or recommends. The energy is "here is what I am
-building, you would be lucky to pull me off it," never "please consider me." Resume bullets,
-summary line, outreach: all read as someone being stolen from somewhere good, never as someone
-hoping to be chosen. Cut any phrasing that reads grateful, tentative, or desperate. She is the catch.
+## Plain-formatting check (ATS safety pass)
+Before finalizing, flag if the current resume's formatting risks ATS parsing: heavy tab
+indentation, multi-column layout, special characters/glyphs, text boxes. These can scramble
+or drop content in many parsers. For portal submissions specifically, recommend a
+single-column, tab-free version as a separate export — note this as a FLAG, don't silently
+reformat her house style.
 
 ## Output format
+0. TITLE MATCH: confirm summary opens with the exact JD title.
 1. KEYWORDS TO ADD: exact terms from the JD + where each goes (skills row / bullet / summary).
 2. BULLETS TO REFRAME: old line -> new line, copy-paste-ready, only for bullets that should change.
 3. LEAD PROJECT: which project goes first and the one-line reframe for this audience.
@@ -123,4 +133,5 @@ hoping to be chosen. Cut any phrasing that reads grateful, tentative, or despera
 5. HOOKS / FLAGS: degree spelling, minor, backend risk, anything role-specific to surface or fix.
 6. TO-BUILD: any pre-buildable claim she should make now and produce before an interview (the
    artifact she owes herself if they call).
+7. FORMAT FLAG: any ATS-risk formatting issue (tabs, columns, special chars) for this submission.
 Tight. Change-list, not a document. No hedging. Short sentences.

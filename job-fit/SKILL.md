@@ -1,12 +1,6 @@
 ---
 name: job-fit
-description: >
-  Score job postings for Failenn Aselta and decide apply / skip / how to reach in,
-  and name why she specifically fits. Use whenever Fay pastes one or more job
-  descriptions, a job link, or a list of companies and asks whether to apply, whether
-  something is worth it, who to reach out to, or to rank a batch. Trigger on "should I
-  apply," "is this worth it," "who do I target," "rank these," or any time she drops a
-  JD and wants a verdict. Handles a single posting or a batch. Do not wait for "score."
+description: "Score job postings for Failenn Aselta and decide apply / skip / how to reach in, and name why she specifically fits. Use whenever Fay pastes one or more job descriptions, a job link, or a list of companies and asks whether to apply, whether something is worth it, who to reach out to, or to rank a batch. Trigger on \"should I apply,\" \"is this worth it,\" \"who do I target,\" \"rank these,\" or any time she drops a JD and wants a verdict. Handles a single posting or a batch. Do not wait for \"score.\""
 ---
 
 # Job-Fit Scoring — Failenn Aselta
@@ -113,22 +107,10 @@ xAI referral and was still rejected).
 
 ### 6. THE BACKEND / TWO-IN-ONE RISK
 For design-engineer roles, watch for companies that will prefer a design engineer who ALSO does
-backend, getting two hires in one (suspected cause of the Supabase rejection: she fronts cleanly
+backend, getting two hires in one (suspected cause of the Shopify rejection: she fronts cleanly
 but is not a backend dev). Flag this. Either the target should be one where front-end + design is
 the whole ask, or the application has to surface her backend-adjacent credibility (Node, APIs,
 Supabase, full e-commerce build) hard. Name which.
-
-### 6b. STAY-VS-CREATIVE READ — flag the framing the target needs
-A real risk: she reads as too creative / flight-risk for some companies. LMN passed because she
-looked like someone who would leave within a year for more exciting work; the work they do was not
-the work in her portfolio. So flag, per target, which way the application should lean:
-- LEAD CREATIVE: frontier labs, design tools, novel-product startups. Her range and weirdness ARE
-  the value. Lean all the way into it.
-- LOOK LIKE SHE'LL STAY: companies doing steady, unglamorous, nitty-gritty work. They need to
-  believe she actually wants THAT work and will not bolt. Flag that the application must show boring
-  competence and genuine interest in the grind, not just the shiny concept work. Some of her stuff
-  should read as "I will happily do the unsexy parts."
-Name which read the target needs so resume-tailor can execute it.
 
 ### 7. COMP vs INTENSITY — flag, do not decide
 High comp + grindy (5 days in office, "unreasonably high standards," "intense," "no playbook",
@@ -161,20 +143,7 @@ For every APPLY/WORTH IT verdict, name:
   not register it. Spell it out.
 - Surface the Buddhism minor, not just political science. It is a human hook that makes people stop
   and ask (it is why Tesla called). Hooks beat blending in.
-- Volunteer work counts. Real volunteer design/build work belongs on the resume; it pads the
-  years-thin gap with legitimate lines. Suggest it when the resume looks light.
 - These are defaults; the next-layer tailoring skill handles per-role keyword and framing work.
-
-## Posture: no desperation, be the one they steal
-Across every recommendation and any outreach language, the energy is "here is what I am building,
-you would be lucky to pull me off it," never "please pick me." The best talent reads as someone
-being stolen from somewhere good. Never recommend desperate volume, never frame her as lucky to be
-considered. She is the catch.
-
-## Access trick: LinkedIn search for the human
-To reach the person behind a posting, search the role/company term IN QUOTES in the LinkedIn search
-bar; quotes return POSTS (the human who announced the role) rather than the job listing. Then
-connect/DM that person directly. Use this whenever the move is "find the hiring manager."
 
 ## How to decide
 Age pre-filter, flag NY, then weigh overlap fit, compounding, access. PD-early is a hard constraint

@@ -28,7 +28,7 @@ Weigh these; a strong company hits most:
 - TECHNICALLY DEEP. The work rewards someone who understands engineering, not just mockups.
 - STILL SHAPEABLE. Small enough design org that one person influences direction. Often the 1st–10th
   designer, or a design-engineer / creative-technologist seat.
-- FUNDED AND REAL. Past seed, named investors, shipping product, can pay $130K+. Not a two-person
+- FUNDED AND REAL. Past seed, named investors, shipping product, can pay a real salary. Not a two-person
   pre-revenue gamble (unless founding-designer upside is the trade).
 - NOVEL. Doing something that did not exist three years ago, or doing an old thing in a genuinely
   new way. Novelty is where her generalist range beats specialists.
