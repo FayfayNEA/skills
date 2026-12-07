@@ -45,6 +45,8 @@ Review:
 - motion (respect reduced-motion preferences)
 - inclusive language
 
+When you can run the interface, try the main task with the keyboard. Check where focus lands when a dialog opens and closes, and whether you can finish the task. Use a screen reader to check that a control announces what it does and whether it is selected or expanded. Measure contrast on the rendered foreground and background, including overlays or muted states. For a static design, flag which of these checks still need a working build.
+
 ## 7. States
 
 Never ignore:
@@ -65,6 +67,8 @@ Look for:
 - unexpected inputs
 - abandoned tasks (what happens if they leave mid-flow?)
 - recovery paths (what happens after an error — is there a way forward?)
+
+For responsive reviews, test just below and above any breakpoint that changes the layout. Repeat with a realistic long label or translated string. Look for clipped controls, text that becomes too small to read, and content that wraps into an adjacent region. Record the viewport and state that reproduce the issue. When reviewing a revision, separate problems the change introduced from ones already present in the base.
 
 ---
 

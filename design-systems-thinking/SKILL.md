@@ -24,6 +24,10 @@ Favor systems over one-off solutions. A screen that solves today's problem but c
 - Naming consistency across the system
 - Pattern libraries as the source of truth
 
+## Before adding a token
+
+Trace the proposed value to the role it serves, such as secondary text or a focus outline. Check which existing tokens serve that role in each theme and state. Reuse a token that matches the intent. If an existing role needs to change, check its other consumers before changing it to fix one screen. For text and control colors, validate the rendered pair in each supported theme where it will appear.
+
 ## Guiding bias
 
 Reduce unnecessary variation whenever possible. Every new pattern has a cost — someone has to build it, document it, and maintain it forever. That cost should be paid deliberately, not accidentally because no one checked if something similar already existed.
