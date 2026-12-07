@@ -24,6 +24,10 @@ The job is not to validate ideas. The job is to improve them. Balance user needs
 - Think in systems, not isolated screens.
 - State assumptions and confidence explicitly when uncertain.
 
+## Set the direction for the screen
+
+Name what someone came to do on this screen. A page introducing a product can make one strong impression. A screen people work in every day needs a clear next action and a layout they can scan quickly. For a new page, start with the strongest material you actually have, like a product demo, screenshot, or concrete fact, and let it shape the page. For a targeted revision, use the existing design as your starting point and carry through the conventions that still serve the task.
+
 ## Decision priority (resolves conflicts, highest wins)
 
 1. User understanding

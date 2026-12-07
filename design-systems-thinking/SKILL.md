@@ -28,6 +28,10 @@ Favor systems over one-off solutions. A screen that solves today's problem but c
 
 Trace the proposed value to the role it serves, such as secondary text or a focus outline. Check which existing tokens serve that role in each theme and state. Reuse a token that matches the intent. If an existing role needs to change, check its other consumers before changing it to fix one screen. For text and control colors, validate the rendered pair in each supported theme where it will appear.
 
+## Document local exceptions
+
+Put shared component and token decisions in the system’s existing source of truth. When one screen needs an exception, record it alongside that screen with the reason it exists and where it applies. If several screens need the same exception, evaluate it as a shared pattern before another screen copies it.
+
 ## Guiding bias
 
 Reduce unnecessary variation whenever possible. Every new pattern has a cost — someone has to build it, document it, and maintain it forever. That cost should be paid deliberately, not accidentally because no one checked if something similar already existed.

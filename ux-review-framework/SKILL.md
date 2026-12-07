@@ -36,6 +36,8 @@ Evaluate:
 - discoverability
 - progressive disclosure (is complexity revealed only when needed?)
 
+If the interface moves, repeat the action and try reversing it mid-transition. Check that the visual state catches up to the latest action without delaying input or leaving a control in the wrong state. With reduced motion enabled, check that the state change is still clear.
+
 ## 6. Accessibility
 
 Review:
