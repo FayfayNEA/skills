@@ -1,0 +1,1 @@
+Source: [extract-taste by Julien Thibeaut](https://github.com/ibelick/skills/tree/301548b627b2415413756e85203f1cd1d47b77b4/skills/extract-taste). The five upstream files are unchanged. See [MIT license](LICENSE).

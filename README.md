@@ -21,6 +21,7 @@ work and running my week. Each folder has a `SKILL.md` and an installable
 | [content-design](content-design) | Writes and evaluates UI copy: buttons, errors, empty states, in three tiers |
 | [design-systems-thinking](design-systems-thinking) | Looks at a design through a systems lens: reuse, tokens, governance, scale |
 | [component-anatomy](component-anatomy) | Turns a component or micro-interaction into an annotated "anatomy of" film for posting |
+| [extract-taste](extract-taste) | Turns a visual reference into an editable canvas of colors, typography and key elements. Install from source by copying the folder. |
 | [glisten-background](glisten-background) | Generates a soft, grainy, glowing background image in any colour theme |
 | [proposal-pdf-generator](proposal-pdf-generator) | A clean, minimal, editorial discussion-draft PDF for design and product proposals |
 | [morning](morning) | Renders a morning brief as a styled page, or sets it up as a weekday task |
